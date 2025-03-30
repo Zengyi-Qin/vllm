@@ -2488,7 +2488,7 @@ class MultiModalConfig:
 
         If not set by the user, this defaults to `1`.
         """
-        return self.limit_per_prompt.get(modality, 1)
+        return self.limit_per_prompt.get(modality, 11)
 
     # TODO: Add configs to init vision tower or not.
 
